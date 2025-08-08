@@ -1,0 +1,595 @@
+2025-08-08 03:03:45 [main] INFO  ce.App - Iniciando la carreraa 
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Espada avanza a la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Oro en la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Oro avanza a la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Copa avanza a la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Palo avanza a la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Espada avanza a la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Oro en la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Copa avanza a la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 03:03:45 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 03:03:46 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 03:03:46 [main] INFO  ce.App - Caballo Espada avanza a la casilla 1
+2025-08-08 03:03:46 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 03:03:46 [main] INFO  ce.App - Caballo Oro avanza a la casilla 3
+2025-08-08 03:03:46 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 03:03:46 [main] INFO  ce.App - Caballo Copa avanza a la casilla 1
+2025-08-08 03:03:46 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 03:03:46 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Espada avanza a la casilla 1
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Oro en la casilla 3
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Oro avanza a la casilla 4
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Copa avanza a la casilla 2
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Espada avanza a la casilla 2
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Oro en la casilla 4
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Oro avanza a la casilla 5
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Copa en la casilla 2
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Copa avanza a la casilla 3
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 03:03:47 [main] INFO  ce.App - Caballo Espada retrocede de la casilla 2 a la casilla 1
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Espada avanza a la casilla 2
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Oro en la casilla 5
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Copa en la casilla 3
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Copa avanza a la casilla 3
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Espada en la casilla 2
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Espada avanza a la casilla 3
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Copa en la casilla 3
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Copa avanza a la casilla 4
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 03:03:48 [main] INFO  ce.App - Caballo Espada retrocede de la casilla 3 a la casilla 2
+2025-08-08 03:03:49 [main] INFO  ce.App - Caballo Espada en la casilla 2
+2025-08-08 03:03:49 [main] INFO  ce.App - Caballo Espada avanza a la casilla 3
+2025-08-08 03:03:49 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 03:03:49 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 03:03:49 [main] INFO  ce.App - Caballo Copa en la casilla 4
+2025-08-08 03:03:49 [main] INFO  ce.App - Caballo Copa avanza a la casilla 4
+2025-08-08 03:03:49 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 03:03:49 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Espada en la casilla 3
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Espada avanza a la casilla 4
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Oro avanza a la casilla 7
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Copa en la casilla 4
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Copa avanza a la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Oro retrocede de la casilla 7 a la casilla 6
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Espada en la casilla 4
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Espada avanza a la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Oro avanza a la casilla 7
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Copa en la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Copa avanza a la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 03:03:50 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 5 a la casilla 4
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Espada en la casilla 5
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Espada avanza a la casilla 5
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Oro en la casilla 7
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Oro avanza a la casilla 8
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Copa en la casilla 5
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Copa avanza a la casilla 5
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Espada en la casilla 5
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Espada avanza a la casilla 6
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Oro en la casilla 8
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Oro avanza a la casilla 9
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Copa en la casilla 5
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Copa avanza a la casilla 5
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 03:03:51 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Espada en la casilla 6
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Espada avanza a la casilla 7
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Oro en la casilla 9
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Oro avanza a la casilla 10
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Oro ha terminado la carrera
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Copa en la casilla 5
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 03:03:52 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Espada en la casilla 7
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Espada avanza a la casilla 7
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Copa en la casilla 6
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Espada en la casilla 7
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Espada avanza a la casilla 8
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Copa en la casilla 6
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Copa avanza a la casilla 7
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 03:03:53 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Espada en la casilla 8
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Espada avanza a la casilla 9
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Copa en la casilla 7
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Copa avanza a la casilla 7
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Espada en la casilla 9
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Espada avanza a la casilla 10
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Espada ha terminado la carrera
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Copa en la casilla 7
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Copa avanza a la casilla 8
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 03:03:54 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 03:03:55 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 03:03:55 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 03:03:55 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 03:03:55 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 03:03:55 [main] INFO  ce.App - Caballo Copa retrocede de la casilla 9 a la casilla 8
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Copa avanza a la casilla 8
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Palo avanza a la casilla 7
+2025-08-08 03:03:56 [main] INFO  ce.App - Caballo Copa retrocede de la casilla 9 a la casilla 8
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Palo en la casilla 7
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Palo avanza a la casilla 7
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Copa en la casilla 9
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Palo en la casilla 7
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 03:03:57 [main] INFO  ce.App - Caballo Copa retrocede de la casilla 9 a la casilla 8
+2025-08-08 03:03:58 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 03:03:58 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 03:03:58 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 03:03:58 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 03:03:59 [main] INFO  ce.App - Caballo Copa en la casilla 9
+2025-08-08 03:03:59 [main] INFO  ce.App - Caballo Copa avanza a la casilla 10
+2025-08-08 03:03:59 [main] INFO  ce.App - Caballo Copa ha terminado la carrera
+2025-08-08 03:03:59 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 03:03:59 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 03:03:59 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 03:03:59 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 03:04:00 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 03:04:00 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 03:04:01 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 03:04:01 [main] INFO  ce.App - Caballo Palo avanza a la casilla 9
+2025-08-08 03:04:01 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 9 a la casilla 8
+2025-08-08 03:04:01 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 03:04:01 [main] INFO  ce.App - Caballo Palo avanza a la casilla 9
+2025-08-08 03:04:02 [main] INFO  ce.App - Caballo Palo en la casilla 9
+2025-08-08 03:04:02 [main] INFO  ce.App - Caballo Palo avanza a la casilla 10
+2025-08-08 03:04:02 [main] INFO  ce.App - Caballo Palo ha terminado la carrera
+2025-08-08 03:04:02 [main] INFO  ce.App - Caballo Oro ha ganado la carrera
+2025-08-08 03:04:02 [main] INFO  ce.App - Caballo Espada ha quedado en segundo lugar
+2025-08-08 03:04:02 [main] INFO  ce.App - Caballo Copa ha quedado en tercer lugar
+2025-08-08 03:04:02 [main] INFO  ce.App - Caballo Palo ha quedado en 4° lugar
+2025-08-08 07:18:29 [main] INFO  ce.App - Iniciando la carreraa 
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Espada avanza a la casilla 2
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Oro en la casilla 1
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Copa avanza a la casilla 1
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Espada en la casilla 2
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Espada avanza a la casilla 2
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Copa avanza a la casilla 1
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:18:29 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Espada en la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Espada avanza a la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Copa avanza a la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Copa retrocede de la casilla 2 a la casilla 1
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Espada en la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Espada avanza a la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Oro avanza a la casilla 3
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Copa avanza a la casilla 2
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 07:18:30 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 07:18:31 [main] INFO  ce.App - Caballo Espada en la casilla 2
+2025-08-08 07:18:31 [main] INFO  ce.App - Caballo Espada avanza a la casilla 3
+2025-08-08 07:18:31 [main] INFO  ce.App - Caballo Oro en la casilla 3
+2025-08-08 07:18:31 [main] INFO  ce.App - Caballo Oro avanza a la casilla 3
+2025-08-08 07:18:31 [main] INFO  ce.App - Caballo Copa en la casilla 2
+2025-08-08 07:18:31 [main] INFO  ce.App - Caballo Copa avanza a la casilla 2
+2025-08-08 07:18:31 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 07:18:31 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Espada en la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Espada avanza a la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Oro en la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Oro avanza a la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Copa en la casilla 2
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Copa avanza a la casilla 2
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Espada en la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Espada avanza a la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Oro en la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Oro avanza a la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Copa en la casilla 2
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Copa avanza a la casilla 3
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 07:18:32 [main] INFO  ce.App - Caballo Oro retrocede de la casilla 3 a la casilla 2
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Espada en la casilla 3
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Espada avanza a la casilla 4
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Oro avanza a la casilla 3
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Copa en la casilla 3
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Copa avanza a la casilla 4
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Espada en la casilla 4
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Espada avanza a la casilla 5
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Oro en la casilla 3
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Oro avanza a la casilla 3
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Copa en la casilla 4
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Copa avanza a la casilla 5
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:18:33 [main] INFO  ce.App - Caballo Palo avanza a la casilla 7
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Espada en la casilla 5
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Espada avanza a la casilla 5
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Oro en la casilla 3
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Oro avanza a la casilla 4
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Copa en la casilla 5
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Palo en la casilla 7
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:18:34 [main] INFO  ce.App - Caballo Copa retrocede de la casilla 6 a la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Espada en la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Espada avanza a la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Oro en la casilla 4
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Oro avanza a la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Copa en la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Copa retrocede de la casilla 6 a la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Espada en la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Espada avanza a la casilla 6
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Oro en la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Oro avanza a la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Copa en la casilla 5
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:18:35 [main] INFO  ce.App - Caballo Palo avanza a la casilla 9
+2025-08-08 07:18:36 [main] INFO  ce.App - Caballo Espada en la casilla 6
+2025-08-08 07:18:36 [main] INFO  ce.App - Caballo Espada avanza a la casilla 6
+2025-08-08 07:18:36 [main] INFO  ce.App - Caballo Oro en la casilla 5
+2025-08-08 07:18:36 [main] INFO  ce.App - Caballo Oro avanza a la casilla 5
+2025-08-08 07:18:36 [main] INFO  ce.App - Caballo Copa en la casilla 6
+2025-08-08 07:18:36 [main] INFO  ce.App - Caballo Copa avanza a la casilla 7
+2025-08-08 07:18:36 [main] INFO  ce.App - Caballo Palo en la casilla 9
+2025-08-08 07:18:36 [main] INFO  ce.App - Caballo Palo avanza a la casilla 9
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Espada en la casilla 6
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Espada avanza a la casilla 6
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Oro en la casilla 5
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Copa en la casilla 7
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Copa avanza a la casilla 7
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Palo en la casilla 9
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Palo avanza a la casilla 9
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 9 a la casilla 8
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Espada en la casilla 6
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Espada avanza a la casilla 6
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Oro avanza a la casilla 7
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Copa en la casilla 7
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Copa avanza a la casilla 8
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:18:37 [main] INFO  ce.App - Caballo Palo avanza a la casilla 9
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Espada en la casilla 6
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Espada avanza a la casilla 7
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Oro en la casilla 7
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Oro avanza a la casilla 8
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Copa avanza a la casilla 8
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Palo en la casilla 9
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Palo avanza a la casilla 10
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Palo ha terminado la carrera
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Espada retrocede de la casilla 7 a la casilla 6
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Espada en la casilla 6
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Espada avanza a la casilla 7
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Oro en la casilla 8
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Oro avanza a la casilla 8
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 07:18:38 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 07:18:39 [main] INFO  ce.App - Caballo Espada en la casilla 7
+2025-08-08 07:18:39 [main] INFO  ce.App - Caballo Espada avanza a la casilla 8
+2025-08-08 07:18:39 [main] INFO  ce.App - Caballo Oro en la casilla 8
+2025-08-08 07:18:39 [main] INFO  ce.App - Caballo Oro avanza a la casilla 8
+2025-08-08 07:18:39 [main] INFO  ce.App - Caballo Copa en la casilla 9
+2025-08-08 07:18:39 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 07:18:39 [main] INFO  ce.App - Caballo Copa retrocede de la casilla 9 a la casilla 8
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Espada en la casilla 8
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Espada avanza a la casilla 9
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Oro en la casilla 8
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Oro avanza a la casilla 9
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Copa retrocede de la casilla 9 a la casilla 8
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Espada en la casilla 9
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Espada avanza a la casilla 9
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Oro en la casilla 9
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Oro avanza a la casilla 10
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Oro ha terminado la carrera
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 07:18:40 [main] INFO  ce.App - Caballo Copa avanza a la casilla 8
+2025-08-08 07:18:41 [main] INFO  ce.App - Caballo Espada en la casilla 9
+2025-08-08 07:18:41 [main] INFO  ce.App - Caballo Espada avanza a la casilla 10
+2025-08-08 07:18:41 [main] INFO  ce.App - Caballo Espada ha terminado la carrera
+2025-08-08 07:18:41 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 07:18:41 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 07:18:41 [main] INFO  ce.App - Caballo Copa en la casilla 9
+2025-08-08 07:18:41 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 07:18:42 [main] INFO  ce.App - Caballo Copa en la casilla 9
+2025-08-08 07:18:42 [main] INFO  ce.App - Caballo Copa avanza a la casilla 10
+2025-08-08 07:18:42 [main] INFO  ce.App - Caballo Copa ha terminado la carrera
+2025-08-08 07:18:43 [main] INFO  ce.App - Caballo Palo ha ganado la carrera
+2025-08-08 07:18:43 [main] INFO  ce.App - Caballo Oro ha quedado en segundo lugar
+2025-08-08 07:18:43 [main] INFO  ce.App - Caballo Espada ha quedado en tercer lugar
+2025-08-08 07:18:43 [main] INFO  ce.App - Caballo Copa ha quedado en 4° lugar
+2025-08-08 07:19:12 [main] INFO  ce.App - Iniciando la carreraa 
+2025-08-08 07:19:12 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 07:19:12 [main] INFO  ce.App - Caballo Espada avanza a la casilla 1
+2025-08-08 07:19:12 [main] INFO  ce.App - Caballo Oro en la casilla 1
+2025-08-08 07:19:12 [main] INFO  ce.App - Caballo Oro avanza a la casilla 1
+2025-08-08 07:19:12 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 07:19:12 [main] INFO  ce.App - Caballo Copa avanza a la casilla 1
+2025-08-08 07:19:12 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 07:19:12 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Espada en la casilla 1
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Espada avanza a la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Oro en la casilla 1
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Copa en la casilla 1
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Copa avanza a la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 2 a la casilla 0
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Espada en la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Espada avanza a la casilla 3
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Copa en la casilla 2
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Copa avanza a la casilla 3
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Palo en la casilla 0
+2025-08-08 07:19:13 [main] INFO  ce.App - Caballo Palo avanza a la casilla 0
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Espada en la casilla 3
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Espada avanza a la casilla 4
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Copa en la casilla 3
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Copa avanza a la casilla 3
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Palo en la casilla 0
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Palo avanza a la casilla 0
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Espada en la casilla 4
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Espada avanza a la casilla 4
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Copa en la casilla 3
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Copa avanza a la casilla 4
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Palo en la casilla 0
+2025-08-08 07:19:14 [main] INFO  ce.App - Caballo Palo avanza a la casilla 1
+2025-08-08 07:19:15 [main] INFO  ce.App - Caballo Espada en la casilla 4
+2025-08-08 07:19:15 [main] INFO  ce.App - Caballo Espada avanza a la casilla 5
+2025-08-08 07:19:15 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:19:15 [main] INFO  ce.App - Caballo Oro avanza a la casilla 2
+2025-08-08 07:19:15 [main] INFO  ce.App - Caballo Copa en la casilla 4
+2025-08-08 07:19:15 [main] INFO  ce.App - Caballo Copa avanza a la casilla 4
+2025-08-08 07:19:15 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 07:19:15 [main] INFO  ce.App - Caballo Palo avanza a la casilla 1
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Espada en la casilla 5
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Espada avanza a la casilla 6
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Oro en la casilla 2
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Oro avanza a la casilla 3
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Copa en la casilla 4
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Copa avanza a la casilla 4
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Palo avanza a la casilla 1
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Espada en la casilla 6
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Espada avanza a la casilla 7
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Oro en la casilla 3
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Oro avanza a la casilla 4
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Copa en la casilla 4
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Copa avanza a la casilla 5
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 07:19:16 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:19:17 [main] INFO  ce.App - Caballo Espada en la casilla 7
+2025-08-08 07:19:17 [main] INFO  ce.App - Caballo Espada avanza a la casilla 7
+2025-08-08 07:19:17 [main] INFO  ce.App - Caballo Oro en la casilla 4
+2025-08-08 07:19:17 [main] INFO  ce.App - Caballo Oro avanza a la casilla 5
+2025-08-08 07:19:17 [main] INFO  ce.App - Caballo Copa en la casilla 5
+2025-08-08 07:19:17 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 07:19:17 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:19:17 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Espada en la casilla 7
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Espada avanza a la casilla 8
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Oro en la casilla 5
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Oro avanza a la casilla 5
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Copa en la casilla 6
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Espada en la casilla 8
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Espada avanza a la casilla 8
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Oro en la casilla 5
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Copa en la casilla 6
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 07:19:18 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 3 a la casilla 1
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Espada en la casilla 8
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Espada avanza a la casilla 8
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Copa en la casilla 6
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Copa avanza a la casilla 6
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Palo avanza a la casilla 1
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Espada en la casilla 8
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Espada avanza a la casilla 8
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Copa en la casilla 6
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Copa avanza a la casilla 7
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Palo en la casilla 1
+2025-08-08 07:19:19 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:19:20 [main] INFO  ce.App - Caballo Espada en la casilla 8
+2025-08-08 07:19:20 [main] INFO  ce.App - Caballo Espada avanza a la casilla 9
+2025-08-08 07:19:20 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 07:19:20 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 07:19:20 [main] INFO  ce.App - Caballo Copa en la casilla 7
+2025-08-08 07:19:20 [main] INFO  ce.App - Caballo Copa avanza a la casilla 7
+2025-08-08 07:19:20 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:19:20 [main] INFO  ce.App - Caballo Palo avanza a la casilla 2
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Espada en la casilla 9
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Espada avanza a la casilla 10
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Espada ha terminado la carrera
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Copa en la casilla 7
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Copa avanza a la casilla 8
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Oro avanza a la casilla 6
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Copa en la casilla 8
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 07:19:21 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Oro en la casilla 6
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Oro avanza a la casilla 7
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Copa en la casilla 9
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Oro en la casilla 7
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Oro avanza a la casilla 7
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Copa en la casilla 9
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Copa avanza a la casilla 9
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 07:19:22 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 07:19:23 [main] INFO  ce.App - Caballo Oro en la casilla 7
+2025-08-08 07:19:23 [main] INFO  ce.App - Caballo Oro avanza a la casilla 7
+2025-08-08 07:19:23 [main] INFO  ce.App - Caballo Copa en la casilla 9
+2025-08-08 07:19:23 [main] INFO  ce.App - Caballo Copa avanza a la casilla 10
+2025-08-08 07:19:23 [main] INFO  ce.App - Caballo Copa ha terminado la carrera
+2025-08-08 07:19:23 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 07:19:23 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 07:19:23 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 4 a la casilla 2
+2025-08-08 07:19:24 [main] INFO  ce.App - Caballo Oro en la casilla 7
+2025-08-08 07:19:24 [main] INFO  ce.App - Caballo Oro avanza a la casilla 8
+2025-08-08 07:19:24 [main] INFO  ce.App - Caballo Palo en la casilla 2
+2025-08-08 07:19:24 [main] INFO  ce.App - Caballo Palo avanza a la casilla 3
+2025-08-08 07:19:24 [main] INFO  ce.App - Caballo Oro en la casilla 8
+2025-08-08 07:19:24 [main] INFO  ce.App - Caballo Oro avanza a la casilla 9
+2025-08-08 07:19:24 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 07:19:24 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 07:19:25 [main] INFO  ce.App - Caballo Oro en la casilla 9
+2025-08-08 07:19:25 [main] INFO  ce.App - Caballo Oro avanza a la casilla 10
+2025-08-08 07:19:25 [main] INFO  ce.App - Caballo Oro ha terminado la carrera
+2025-08-08 07:19:25 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 07:19:25 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 07:19:25 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 5 a la casilla 3
+2025-08-08 07:19:25 [main] INFO  ce.App - Caballo Palo en la casilla 3
+2025-08-08 07:19:25 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 07:19:26 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 07:19:26 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 07:19:27 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 07:19:27 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 07:19:27 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 07:19:27 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 07:19:28 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 07:19:28 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 07:19:28 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 07:19:28 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:28 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 6 a la casilla 4
+2025-08-08 07:19:29 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 07:19:29 [main] INFO  ce.App - Caballo Palo avanza a la casilla 4
+2025-08-08 07:19:30 [main] INFO  ce.App - Caballo Palo en la casilla 4
+2025-08-08 07:19:30 [main] INFO  ce.App - Caballo Palo avanza a la casilla 5
+2025-08-08 07:19:30 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 07:19:30 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:31 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:31 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:32 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:32 [main] INFO  ce.App - Caballo Palo avanza a la casilla 7
+2025-08-08 07:19:32 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 7 a la casilla 5
+2025-08-08 07:19:32 [main] INFO  ce.App - Caballo Palo en la casilla 5
+2025-08-08 07:19:32 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:33 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:33 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:33 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:33 [main] INFO  ce.App - Caballo Palo avanza a la casilla 7
+2025-08-08 07:19:34 [main] INFO  ce.App - Caballo Palo en la casilla 7
+2025-08-08 07:19:34 [main] INFO  ce.App - Caballo Palo avanza a la casilla 7
+2025-08-08 07:19:35 [main] INFO  ce.App - Caballo Palo en la casilla 7
+2025-08-08 07:19:35 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:19:35 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 8 a la casilla 6
+2025-08-08 07:19:35 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:35 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:36 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:36 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:36 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:36 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:37 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:37 [main] INFO  ce.App - Caballo Palo avanza a la casilla 6
+2025-08-08 07:19:38 [main] INFO  ce.App - Caballo Palo en la casilla 6
+2025-08-08 07:19:38 [main] INFO  ce.App - Caballo Palo avanza a la casilla 7
+2025-08-08 07:19:38 [main] INFO  ce.App - Caballo Palo en la casilla 7
+2025-08-08 07:19:38 [main] INFO  ce.App - Caballo Palo avanza a la casilla 7
+2025-08-08 07:19:39 [main] INFO  ce.App - Caballo Palo en la casilla 7
+2025-08-08 07:19:39 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:19:39 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:19:39 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:19:40 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:19:40 [main] INFO  ce.App - Caballo Palo avanza a la casilla 9
+2025-08-08 07:19:40 [main] INFO  ce.App - Caballo Palo retrocede de la casilla 9 a la casilla 7
+2025-08-08 07:19:41 [main] INFO  ce.App - Caballo Palo en la casilla 7
+2025-08-08 07:19:41 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:19:41 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:19:41 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:19:42 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:19:42 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:19:43 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:19:43 [main] INFO  ce.App - Caballo Palo avanza a la casilla 8
+2025-08-08 07:19:43 [main] INFO  ce.App - Caballo Palo en la casilla 8
+2025-08-08 07:19:43 [main] INFO  ce.App - Caballo Palo avanza a la casilla 9
+2025-08-08 07:19:44 [main] INFO  ce.App - Caballo Palo en la casilla 9
+2025-08-08 07:19:44 [main] INFO  ce.App - Caballo Palo avanza a la casilla 10
+2025-08-08 07:19:44 [main] INFO  ce.App - Caballo Palo ha terminado la carrera
+2025-08-08 07:19:44 [main] INFO  ce.App - Caballo Espada ha ganado la carrera
+2025-08-08 07:19:44 [main] INFO  ce.App - Caballo Copa ha quedado en segundo lugar
+2025-08-08 07:19:44 [main] INFO  ce.App - Caballo Oro ha quedado en tercer lugar
+2025-08-08 07:19:44 [main] INFO  ce.App - Caballo Palo ha quedado en 4° lugar
